@@ -1,4 +1,5 @@
 username:
+email:
 password:
 login button
 forgot password
